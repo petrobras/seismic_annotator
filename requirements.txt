@@ -1,0 +1,16 @@
+jupyter
+ipykernel
+pandas
+matplotlib
+seaborn
+scipy
+scikit-learn==1.6.1
+scikit-image
+dask==2025.2.0
+segyio
+numpy>=1.26.0,<2.0
+opencv-python
+numba
+ipycanvas
+ipympl
+nicegui

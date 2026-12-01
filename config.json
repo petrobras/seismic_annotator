@@ -1,0 +1,15 @@
+{
+  "suffixes": [
+    "_seismic",
+    "_lowspectral",
+    "_midspectral",
+    "_highspectral"
+  ],
+  "directories": [
+    {
+      "name": "parihaka",
+      "input": "<path_to_dataset>",
+      "output": "label_out/parihaka"
+    }
+  ]
+}
